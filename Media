@@ -1,0 +1,36 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+float media(int N1,int N2,int N3){
+
+    return (N1 + N2 + N3) / 3;
+}
+
+int main(){
+    
+    int total_aluno;
+    cin >> total_aluno;
+    
+    while(total_aluno != 0){
+        
+        cin.ignore();
+
+        string nome;
+        getline(cin,nome);
+
+        float N1,N2,N3;
+        cin >> N1 >> N2 >> N3;
+
+        float media_1 = media(N1,N2,N3);
+
+        cout << "aluno: "<< nome << endl;
+        cout << "Media: "<< media_1 << endl;
+        
+
+        total_aluno--;    
+    }
+
+
+    return 0;
+}
